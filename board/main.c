@@ -176,7 +176,7 @@ static void tick_handler(void) {
 
       // tick drivers at 1Hz
       // fork: this board holds the ignition voltage line high permanently, so voltage-based
-      // detection (harness_check_ignition) never reports off — CAN-based ignition only
+      // detection (the harness SBU line) never reports off — CAN-based ignition only
       bool started = ignition_can;
       bootkick_tick(started, recent_heartbeat);
 
